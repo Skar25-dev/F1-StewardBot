@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Dataset y datos generados (no se suben al repositorio)
+frames/
+accidentes/
+videos/
+resultados/
+temp_*.jpg
+*.zip
+
+# Pesos del modelo (se publican aparte)
+*.pth
